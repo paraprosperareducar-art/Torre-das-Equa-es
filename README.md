@@ -8,3 +8,7 @@ Extraia o ZIP, crie um repositório no GitHub e envie os arquivos da pasta (pack
 A/D ou setas, espaço para pular, J para machado, K para raio. Botões na tela para celular.
 
 V2: sprites PNG recortados, animações visuais, fundos e plataformas ilustradas.
+
+
+## Upload dividido
+Envie public e public2 separadamente, mantendo ambas na raiz ao lado de server.js. O servidor busca os assets nas duas pastas. Use Web Service Node no Render.
