@@ -6,3 +6,5 @@ Execute `npm start` e abra http://localhost:3000. Também é possível abrir pub
 Extraia o ZIP, crie um repositório no GitHub e envie os arquivos da pasta (package.json, server.js, render.yaml, public e README.md). No Render, crie um Web Service conectado ao repositório, runtime Node, build `npm install`, start `npm start`. Ou use Blueprint com render.yaml. Abra a URL fornecida pelo Render.
 ## Controles
 A/D ou setas, espaço para pular, J para machado, K para raio. Botões na tela para celular.
+
+V2: sprites PNG recortados, animações visuais, fundos e plataformas ilustradas.
