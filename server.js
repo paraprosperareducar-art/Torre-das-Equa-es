@@ -1,0 +1,1 @@
+const http=require('http'),fs=require('fs'),path=require('path');http.createServer((req,res)=>{const p=path.join(__dirname,'public','index.html');res.setHeader('Content-Type','text/html; charset=utf-8');fs.createReadStream(p).pipe(res)}).listen(process.env.PORT||3000,'0.0.0.0');
